@@ -1,0 +1,9 @@
+RiTW: Starting ArduCopter : /home/nunyeou/ardupilot/build/sitl/bin/arducopter -w --model JSON --speedup 1 --sysid 2 --slave 0 --defaults ../../../../ardupilot/Tools/autotest/default_params/copter.parm,../../../../ardupilot/Tools/autotest/default_params/gazebo-iris.parm --sim-address=127.0.0.1 -I1 --home -6.8915,107.61070000000001,770.0,0.0
+SIM_VEHICLE: Start
+SIM_VEHICLE: Starting up at [-6.8915, 107.6107, 770.0, 0.0]
+SIM_VEHICLE: Using defaults from (../../../../ardupilot/Tools/autotest/default_params/copter.parm,../../../../ardupilot/Tools/autotest/default_params/gazebo-iris.parm)
+SIM_VEHICLE: Run ArduCopter
+SIM_VEHICLE: "/home/nunyeou/ardupilot/Tools/autotest/run_in_terminal_window.sh" "ArduCopter" "/home/nunyeou/ardupilot/build/sitl/bin/arducopter" "-w" "--model" "JSON" "--speedup" "1" "--sysid" "2" "--slave" "0" "--defaults" "../../../../ardupilot/Tools/autotest/default_params/copter.parm,../../../../ardupilot/Tools/autotest/default_params/gazebo-iris.parm" "--sim-address=127.0.0.1" "-I1" "--home" "-6.8915,107.61070000000001,770.0,0.0"
+SIM_VEHICLE: Waiting for SITL to exit
+SIM_VEHICLE: Keyboard Interrupt received ...
+SIM_VEHICLE: Killing tasks
